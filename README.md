@@ -17,18 +17,6 @@
 - `?names=게임1,게임2` URL 매개변수로 명단 자동 입력
 - 브라우저 로컬 저장 및 배포 시 최신 버전 자동 반영
 
-## 실행과 빌드
-
-Node.js 20 이상과 pnpm이 필요하다.
-
-```powershell
-pnpm install
-pnpm dev
-pnpm build
-```
-
-개발 주소는 `http://localhost:1235`이며, 정적 배포 파일은 `dist` 폴더에 생성된다.
-
 ## 이미지와 라이선스
 
 핀볼 엔진은 [Marble Roulette](https://github.com/lazygyu/roulette)를 기반으로 하며 소스코드는 [MIT License](LICENSE)를 따른다. `Marble Roulette`와 `마블 룰렛` 명칭은 원본 프로젝트를 식별하기 위해서만 사용한다.
