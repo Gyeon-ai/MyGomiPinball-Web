@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 
 /** 잠그는 그림 폴더(저장소 기준). 하위 폴더까지 포함한다. */
-export const PERSONACON_DIRS = ['assets/paw-skins'].map((dir) => resolve(ROOT, dir));
+// 2026-12-02 공 그림을 발바닥(assets/paw-skins, 삭제)에서 곰 얼굴로 바꾸며 잠그는 폴더도 바꿈(키는 같은 PERSONACON_KEY)
+export const PERSONACON_DIRS = ['assets/bear-skins'].map((dir) => resolve(ROOT, dir));
 const MAGIC = Buffer.from('NWPC1');
 
 export class KeyError extends Error {}

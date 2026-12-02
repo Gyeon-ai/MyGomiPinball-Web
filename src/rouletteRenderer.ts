@@ -51,19 +51,24 @@ function uiScale(): number {
 function timerExtraScale(): number {
   return typeof matchMedia === 'function' && matchMedia('(min-width: 751px)').matches ? 1.15 : 1;
 }
+// 공 그림: 곰이 곰 얼굴 12장(2026-12-02, 사용자가 디자인 대화에서 곰 공을 고르고 "안 고른거 폐기하고, 지금 선택한걸로 가자").
+// 원본 `시안\마이곰이핀볼-공\곰얼굴\최종\bear-00~11-<이름>.png`를 영문 이름으로 복사(바이트 같음). 순서: 00 기본, 01 외계인 안경, 02 하트 눈,
+// 03 픽셀 선글라스, 04 빙글빙글 안경, 05 천사 링, 06 뿔테 안경, 07 졸린 눈, 08 악마 뿔, 09 고글 이마, 10 무지개 선글라스, 11 베레모.
+// 그림을 씌우는 방식(불투명 영역을 찾아 정사각형으로 잘라 씀, pawSkin.ts)은 발바닥 때와 같다. 머리 위 장식(천사 링·베레모·뿔)도 불투명 영역에 들어가 잘리지 않는다.
+// 그림은 저장소에 암호화(.png.enc)로만 있고 빌드 때 PERSONACON_KEY로 푼다(scripts/decrypt-personacons.mjs). 이전 발바닥 그림은 2026-12-02 삭제.
 const PAW_SKIN_URLS = [
-  new URL('../assets/paw-skins/paw-00.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-01.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-02.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-03.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-05.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-06.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-07.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-12.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-14.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-15.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-18.png', import.meta.url),
-  new URL('../assets/paw-skins/paw-cookie.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-00.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-01.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-02.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-03.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-04.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-05.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-06.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-07.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-08.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-09.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-10.png', import.meta.url),
+  new URL('../assets/bear-skins/bear-11.png', import.meta.url),
 ];
 
 export class RouletteRenderer {
