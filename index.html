@@ -6,12 +6,14 @@
 
   <title>곰이 핀볼</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="apple-touch-icon" href="assets/mygomi-pinball-icon.png?v=mygomi-v1">
-  <link rel="icon" type="image/png" href="assets/mygomi-pinball-icon.png?v=mygomi-v1">
-  <link rel="manifest" href="assets/manifest.json?v=mygomi-v1">
+  <!-- 2026-12-03 사용자 "사이트 아이콘도 바꿔줄래": 기본 곰 얼굴 아이콘(_측정\마이곰이-곰공\make-icons.py로 만듦, 곰 그림과 같이 잠김) -->
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/bear-skins/icon-180.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/bear-skins/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/bear-skins/icon-192.png">
+  <link rel="manifest" href="assets/manifest.json?v=mygomi-v2">
 
-  <meta name="msapplication-TileColor" content="#4a2431">
-  <meta name="msapplication-TileImage" content="assets/mygomi-pinball-icon.png">
+  <meta name="msapplication-TileColor" content="#2a1c18">
+  <meta name="msapplication-TileImage" content="assets/bear-skins/icon-192.png">
   <meta name="theme-color" content="#000000">
 
   <meta name="description" content="마이곰이 발바닥 공을 굴려 오늘의 게임이나 당첨자를 뽑는 핀볼 추첨기">
@@ -30,6 +32,8 @@
     // 값은 CSS --ui-scale(assets/style.scss 맨 아래)과 window.__uiScale(src/rouletteRenderer.ts)에 같이 넣는다.
     (function () {
       function update() {
+        // 이름표를 미니맵과 같은 비율로 줄인다(미니맵은 화면 폭 1280px보다 좁으면 비례해 줄어듦, 힌콕과 같음)
+        document.documentElement.style.setProperty('--mm-scale', String(Math.min(1, window.innerWidth / 1280)));
         var scale = Math.max(1, (window.outerWidth || window.innerWidth) / 1920);
         window.__uiScale = scale;
         document.documentElement.style.setProperty('--ui-scale', String(scale));
@@ -445,8 +449,9 @@
   }
 </script>
 <h1 class="sr-only">곰이 핀볼 - 랜덤 추첨기</h1>
+<!-- 2026-12-03 사용자 "이런식으로 바꿔줄래?" → "이거처럼"(힌콕 이름표): 미니맵 위에 미니맵 폭(208px)으로, 왼쪽 작은 네모 칸에 기본 곰 얼굴 공, 글씨는 가운데 -->
 <header class="brand-mark" aria-label="곰이 핀볼">
-  <img src="assets/mygomi-pinball-icon.png" alt="" width="76" height="76">
+  <i class="brand-ball" aria-hidden="true"><img src="assets/bear-skins/bear-00.png" alt="" width="40" height="40"></i>
   <strong>곰이 핀볼</strong>
 </header>
 <div id="settings" class="settings">

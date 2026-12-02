@@ -185,7 +185,10 @@ export class Marble {
         ctx.imageSmoothingQuality = 'high';
         ctx.translate(x, y);
         ctx.rotate(angle);
-        ctx.drawImage(skin, -hs, -hs, hs * 2, hs * 2);
+        // 곰 얼굴 그림은 귀·장식이 정사각형 모서리까지 차 있어 공 둘레(당첨 표시 흰 원) 밖으로 나갔다(가장 먼 점이 반지름의 1.18배).
+        // 2026-12-03 사용자 "공 그림 크기 살짝 줄여줄래? 저 흰 원 안에 들어가도록": 그림만 0.82배로 그린다(1/1.18보다 조금 작게, 흰 원 두께 고려). 공 크기·물리는 그대로.
+        const skinHalf = hs * 0.82;
+        ctx.drawImage(skin, -skinHalf, -skinHalf, skinHalf * 2, skinHalf * 2);
         ctx.imageSmoothingEnabled = imageSmoothingEnabled;
         ctx.imageSmoothingQuality = imageSmoothingQuality;
       });

@@ -18,7 +18,6 @@ This project is based on [Marble Roulette](https://github.com/lazygyu/roulette).
 
 The MIT License applies to the source code, not to the following project-specific image assets:
 
-- `assets/mygomi-pinball-icon.png`
-- `assets/bear-skins/*.png` (bear-face marble art; the repository holds only the encrypted `*.png.enc` files)
+- `assets/bear-skins/*.png` (bear-face marble art and site icons; the repository holds only the encrypted `*.png.enc` files)
 
 Rights to those images remain with their respective rights holders. Their inclusion in this repository does not grant permission to reuse, modify, or redistribute them independently. Public redistribution requires authorization from the applicable rights holder.
