@@ -2,8 +2,8 @@
 
 마이곰이 발바닥 아이콘 공으로 게임이나 당첨자를 뽑는 방송용 웹 핀볼입니다. [Marble Roulette](https://github.com/lazygyu/roulette)를 기반으로 하며 서버나 데이터베이스 없이 정적 파일로 동작합니다.
 
-- 웹사이트: https://gyeon-ai.github.io/MyGomiPinball-Web/
-- GitHub: https://github.com/Gyeon-ai/MyGomiPinball-Web
+- 웹사이트: https://gyeon-ai.github.io/MyGomieePinball-Web/
+- GitHub: https://github.com/Gyeon-ai/MyGomieePinball-Web
 
 ## 주요 기능
 
